@@ -1,8 +1,5 @@
 ---
-tags:
-  - Theory
-  - Thermals
----
+
 **Peltier-Seebeck Effect**
 
 The Peltier and Seebeck Effects are closely related, and are often referred to as the Peltier-Seebeck Effect.
